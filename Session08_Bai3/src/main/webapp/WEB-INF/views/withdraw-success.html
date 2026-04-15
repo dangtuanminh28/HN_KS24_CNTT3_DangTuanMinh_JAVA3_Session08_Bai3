@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Thành công</title>
+</head>
+<body>
+<h1>GIAO DỊCH THÀNH CÔNG</h1>
+
+<p>Số tiền bạn đã rút là:
+    <b th:text="${amount}">0</b> VNĐ
+</p>
+
+<hr>
+    <a th:href="@{/withdraw}">Quay lại</a>
+</body>
+</html>

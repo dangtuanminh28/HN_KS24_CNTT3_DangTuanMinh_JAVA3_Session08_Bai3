@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>Bài </title>
+</head>
+<body>
+
+<form th:action="@{/withdraw/process}" th:object="${withdrawDto}" method="post">
+  <div>
+    <label>Nhập số tiền:</label>
+    <input type="number" th:field="*{withdrawAmount}" />
+
+    <span style="color: red"
+          th:if="${#fields.hasErrors('withdrawAmount')}"
+          th:errors="*{withdrawAmount}">
+            </span>
+  </div>
+
+  <br/>
+  <button type="submit">Xác nhận</button>
+</form>
+
+<hr/>
+</body>
+</html>

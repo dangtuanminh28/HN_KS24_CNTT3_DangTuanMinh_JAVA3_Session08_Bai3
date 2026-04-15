@@ -1,0 +1,23 @@
+Xác định Input/Output
+Input: withdrawAmount (Số tiền khách nhập).
+Logic kiểm tra:
+value < 50000: Loại (Không đủ hạn mức tối thiểu).
+value % 10000 != 0: Loại (Không phải bội số của 10k).
+
+Output: Trả về true nếu thỏa mãn cả 2, nếu ko trả về false.
+False: Trả về lỗi 400.
+
+2. Sơ đồ logic kiểm tra
+
+Plaintext
+BẮT ĐẦU KIỂM TRA (isValid):
+  1. Lấy giá trị 'value' truyền vào.
+  2. NẾU value == null:
+     - true (Để @NotNull hoặc @NotBlank).
+  3. NẾU value < 50000:
+     - false (Lỗi: Số tiền tối thiểu 50k).
+  4. NẾU value % 10000 != 0:
+     - false (Lỗi: Phải là bội số của 10k).
+  5. CÁC TRƯỜNG HỢP CÒN LẠI:
+     - true.
+KẾT THÚC.
